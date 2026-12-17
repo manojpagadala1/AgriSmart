@@ -145,8 +145,18 @@ cd frontend
 npm run build
 ```
 
+## Free Test Deployment (Vercel + Render)
+The frontend is deployed on Vercel. The Django API can be created from the root `render.yaml` Blueprint by connecting this GitHub repository in the Render dashboard and applying the Blueprint. It provisions a free Render web service and PostgreSQL database for testing.
+
+Render's free web service can sleep when idle, and its free PostgreSQL database expires after 30 days. Do not use this configuration for production or important data.
+
+After the Render service is live:
+1. Copy its public `.onrender.com` URL and add `VITE_API_BASE_URL` to the Vercel project's Production environment variables, with the value `https://<render-service>.onrender.com/api`.
+2. Redeploy the Vercel frontend so the built app uses the API URL.
+3. Register a farmer account on the deployed frontend. Do not use the local seeded demo passwords on a public deployment.
+
 ## Production Deployment Notes
 1. Set `DJANGO_DEBUG=False`, a strong `DJANGO_SECRET_KEY`, and `DB_ENGINE=postgresql`.
-2. Update `DJANGO_ALLOWED_HOSTS` and `CORS_ALLOWED_ORIGINS` to your production domain.
-3. Build the frontend (`npm run build`) and serve `frontend/dist/` via Nginx/Vercel/CDN, proxying `/api/` and `/media/` to Gunicorn/Uvicorn behind HTTPS.
+2. Set `DATABASE_URL` to a persistent PostgreSQL database URL. `DJANGO_ALLOWED_HOSTS` should contain the API host; `RENDER_EXTERNAL_HOSTNAME` is also allowed automatically on Render. Set `CORS_ALLOWED_ORIGINS` to the deployed frontend origin.
+3. Build the frontend (`npm run build`) and serve `frontend/dist/` via Nginx/Vercel/CDN, setting `VITE_API_BASE_URL` to the API's HTTPS `/api` URL.
 4. Run `python manage.py collectstatic` before starting the production WSGI/ASGI server.
