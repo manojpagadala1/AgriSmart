@@ -1,0 +1,18 @@
+ICAR-Aligned Paddy (Rice) & Soil Health Management Reference Guide
+
+1. Soil Health and pH Management
+- Optimal soil pH for rice (Oryza sativa) ranges between 5.5 and 7.0, though rice tolerates slightly acidic soils well when flooded.
+- Maintain soil organic carbon above 0.5% by incorporating green manure crops (such as Sesbania / Dhaincha) or well-decomposed Farmyard Manure (FYM) prior to puddling.
+- Nitrogen (N) should be applied in split doses—basal, active tillering, and panicle initiation—rather than all at once to minimize volatilization and leaching losses.
+- Excess nitrogen late in the season increases lodging risk and attracts brown planthopper and sheath blight.
+
+2. Water Management in Paddy
+- Maintain 2–5 cm standing water during transplanting and active vegetative stages, avoiding continuous deep flooding.
+- Alternate Wetting and Drying (AWD) reduces irrigation water consumption by 15–25% while promoting stronger root aeration and lowering methane emissions.
+- Drain fields 10–15 days prior to harvesting to achieve uniform grain ripening.
+
+3. Integrated Nutrient Diagnostics
+- Nitrogen deficiency shows uniform yellowing of older lower leaves first.
+- Phosphorus deficiency causes stunted tillering and dark-green/purplish upright leaves.
+- Potassium deficiency results in marginal scorching along the tips and edges of older leaves.
+- Zinc deficiency (Khaira disease) appears as dusty brown spots on upper leaves 2–4 weeks after transplanting; verify via Soil Health Card testing before foliar zinc correction.

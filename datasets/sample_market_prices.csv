@@ -1,0 +1,25 @@
+crop_name,variety,market_location,state,min_price,max_price,modal_price,unit,recorded_date,source
+Rice,Sona Masuri,Guntur,Andhra Pradesh,2650,2950,2820,INR / Quintal,2026-10-01,Agmarknet Historical Reference Sample
+Rice,Sona Masuri,Guntur,Andhra Pradesh,2680,2980,2850,INR / Quintal,2026-10-15,Agmarknet Historical Reference Sample
+Rice,Sona Masuri,Guntur,Andhra Pradesh,2700,3020,2890,INR / Quintal,2026-11-01,Agmarknet Historical Reference Sample
+Rice,Sona Masuri,Warangal,Telangana,2600,2900,2780,INR / Quintal,2026-11-01,Agmarknet Historical Reference Sample
+Maize,Yellow Hybrid,Nizamabad,Telangana,2050,2280,2180,INR / Quintal,2026-10-01,Agmarknet Historical Reference Sample
+Maize,Yellow Hybrid,Nizamabad,Telangana,2080,2310,2215,INR / Quintal,2026-10-15,Agmarknet Historical Reference Sample
+Maize,Yellow Hybrid,Nizamabad,Telangana,2100,2350,2240,INR / Quintal,2026-11-01,Agmarknet Historical Reference Sample
+Cotton,Long Staple,Adilabad,Telangana,6700,7250,7020,INR / Quintal,2026-10-01,Agmarknet Historical Reference Sample
+Cotton,Long Staple,Adilabad,Telangana,6750,7320,7090,INR / Quintal,2026-10-15,Agmarknet Historical Reference Sample
+Cotton,Long Staple,Adilabad,Telangana,6820,7400,7150,INR / Quintal,2026-11-01,Agmarknet Historical Reference Sample
+Cotton,Medium Staple,Kurnool,Andhra Pradesh,6600,7150,6920,INR / Quintal,2026-11-01,Agmarknet Historical Reference Sample
+Chilli,Teja,Guntur,Andhra Pradesh,15200,17800,16600,INR / Quintal,2026-10-01,Agmarknet Historical Reference Sample
+Chilli,Teja,Guntur,Andhra Pradesh,15600,18100,16950,INR / Quintal,2026-10-15,Agmarknet Historical Reference Sample
+Chilli,Teja,Guntur,Andhra Pradesh,15900,18500,17200,INR / Quintal,2026-11-01,Agmarknet Historical Reference Sample
+Turmeric,Finger,Nizamabad,Telangana,12100,14200,13250,INR / Quintal,2026-10-01,Agmarknet Historical Reference Sample
+Turmeric,Finger,Nizamabad,Telangana,12400,14500,13500,INR / Quintal,2026-11-01,Agmarknet Historical Reference Sample
+Groundnut,Bold,Anantapur,Andhra Pradesh,5800,6450,6150,INR / Quintal,2026-10-01,Agmarknet Historical Reference Sample
+Groundnut,Bold,Anantapur,Andhra Pradesh,5900,6550,6240,INR / Quintal,2026-11-01,Agmarknet Historical Reference Sample
+Wheat,Sharbati,Indore,Madhya Pradesh,2450,2780,2620,INR / Quintal,2026-10-15,Agmarknet Historical Reference Sample
+Wheat,Sharbati,Indore,Madhya Pradesh,2480,2820,2660,INR / Quintal,2026-11-01,Agmarknet Historical Reference Sample
+Tomato,Hybrid,Madanapalle,Andhra Pradesh,1400,2200,1850,INR / Quintal,2026-10-15,Agmarknet Historical Reference Sample
+Tomato,Hybrid,Madanapalle,Andhra Pradesh,1600,2450,2050,INR / Quintal,2026-11-01,Agmarknet Historical Reference Sample
+Onion,Red,Nashik,Maharashtra,2200,2950,2600,INR / Quintal,2026-10-15,Agmarknet Historical Reference Sample
+Onion,Red,Nashik,Maharashtra,2350,3100,2750,INR / Quintal,2026-11-01,Agmarknet Historical Reference Sample

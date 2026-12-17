@@ -1,0 +1,13 @@
+Precision Drip Irrigation & Integrated Pest Management (IPM) Guide
+
+1. Smart Drip Irrigation Principles
+- Drip irrigation delivers water directly to the active crop root zone, achieving 85–95% application efficiency compared to 45–60% for surface flood irrigation.
+- For vegetable and row crops (Tomato, Chilli, Cotton, Maize), maintain root-zone volumetric soil moisture between 35% and 65% depending on soil texture.
+- Sandy soils drain rapidly and require shorter, more frequent irrigation pulses; clay and black cotton (Vertisol) soils retain moisture longer and require longer intervals to avoid waterlogging.
+- Automated soil moisture thresholds must always be reviewed and explicitly authorized by the farm operator before enabling pump relays.
+
+2. Integrated Pest Management (IPM) Core Steps
+- Prevention: Use certified disease-free seed, crop rotation with legumes, and proper plant spacing for canopy airflow.
+- Monitoring: Scout 10–15 random plants per acre twice weekly, inspecting leaf undersides for whiteflies, aphids, thrips, and early fungal lesions.
+- Cultural Controls: Remove heavily diseased lower foliage and avoid late-evening overhead irrigation to minimize leaf wetness duration.
+- Biological & Targeted Controls: Prioritize Trichoderma seed treatment, neem-based botanicals (azadirachtin), and pheromone traps before escalating to targeted chemical sprays recommended by a local Krishi Vigyan Kendra (KVK).

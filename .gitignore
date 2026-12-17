@@ -1,0 +1,34 @@
+# Python & Django
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+db.sqlite3
+*.sqlite3
+staticfiles/
+media/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# AI / ML Artifacts (large binaries or local DBs)
+ai_services/rag/chroma_db/
+ai_services/disease_detection/data/
+ai_services/disease_detection/weights/
+*.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.zip

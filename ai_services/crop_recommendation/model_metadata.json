@@ -1,0 +1,1017 @@
+{
+  "model_type": "RandomForestClassifier (scikit-learn)",
+  "dataset_path": "datasets/crop_recommendation_dataset.csv",
+  "dataset_rows": 2200,
+  "train_rows": 1760,
+  "test_rows": 440,
+  "classes": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "features": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "test_accuracy": 0.9909,
+  "macro_f1": 0.9909,
+  "cv_5fold_mean_accuracy": 0.9941,
+  "cv_5fold_std": 0.0031,
+  "feature_importances": {
+    "N": 0.0955,
+    "P": 0.1493,
+    "K": 0.1854,
+    "temperature": 0.0755,
+    "humidity": 0.219,
+    "ph": 0.0513,
+    "rainfall": 0.2241
+  },
+  "crop_profiles": {
+    "apple": {
+      "N": {
+        "min": 0.0,
+        "mean": 21.28,
+        "max": 40.0
+      },
+      "P": {
+        "min": 120.0,
+        "mean": 133.44,
+        "max": 145.0
+      },
+      "K": {
+        "min": 195.0,
+        "mean": 199.68,
+        "max": 205.0
+      },
+      "temperature": {
+        "min": 21.01,
+        "mean": 22.44,
+        "max": 23.92
+      },
+      "humidity": {
+        "min": 90.01,
+        "mean": 92.36,
+        "max": 94.95
+      },
+      "ph": {
+        "min": 5.5,
+        "mean": 6.01,
+        "max": 6.49
+      },
+      "rainfall": {
+        "min": 100.19,
+        "mean": 112.21,
+        "max": 124.8
+      }
+    },
+    "banana": {
+      "N": {
+        "min": 81.0,
+        "mean": 100.73,
+        "max": 120.0
+      },
+      "P": {
+        "min": 70.0,
+        "mean": 82.97,
+        "max": 95.0
+      },
+      "K": {
+        "min": 45.0,
+        "mean": 49.92,
+        "max": 55.0
+      },
+      "temperature": {
+        "min": 25.03,
+        "mean": 27.48,
+        "max": 29.86
+      },
+      "humidity": {
+        "min": 75.09,
+        "mean": 80.5,
+        "max": 84.97
+      },
+      "ph": {
+        "min": 5.51,
+        "mean": 5.99,
+        "max": 6.5
+      },
+      "rainfall": {
+        "min": 90.28,
+        "mean": 104.43,
+        "max": 119.87
+      }
+    },
+    "blackgram": {
+      "N": {
+        "min": 20.0,
+        "mean": 39.1,
+        "max": 60.0
+      },
+      "P": {
+        "min": 55.0,
+        "mean": 66.68,
+        "max": 80.0
+      },
+      "K": {
+        "min": 15.0,
+        "mean": 19.89,
+        "max": 25.0
+      },
+      "temperature": {
+        "min": 25.03,
+        "mean": 30.04,
+        "max": 34.99
+      },
+      "humidity": {
+        "min": 60.06,
+        "mean": 64.88,
+        "max": 69.96
+      },
+      "ph": {
+        "min": 6.5,
+        "mean": 7.12,
+        "max": 7.79
+      },
+      "rainfall": {
+        "min": 60.31,
+        "mean": 67.27,
+        "max": 74.95
+      }
+    },
+    "chickpea": {
+      "N": {
+        "min": 20.0,
+        "mean": 39.18,
+        "max": 60.0
+      },
+      "P": {
+        "min": 55.0,
+        "mean": 68.16,
+        "max": 80.0
+      },
+      "K": {
+        "min": 75.0,
+        "mean": 79.64,
+        "max": 85.0
+      },
+      "temperature": {
+        "min": 17.0,
+        "mean": 18.98,
+        "max": 20.97
+      },
+      "humidity": {
+        "min": 14.16,
+        "mean": 17.22,
+        "max": 20.0
+      },
+      "ph": {
+        "min": 6.01,
+        "mean": 7.34,
+        "max": 8.8
+      },
+      "rainfall": {
+        "min": 65.03,
+        "mean": 80.12,
+        "max": 94.9
+      }
+    },
+    "coconut": {
+      "N": {
+        "min": 0.0,
+        "mean": 17.82,
+        "max": 40.0
+      },
+      "P": {
+        "min": 5.0,
+        "mean": 17.08,
+        "max": 30.0
+      },
+      "K": {
+        "min": 25.0,
+        "mean": 29.91,
+        "max": 35.0
+      },
+      "temperature": {
+        "min": 25.01,
+        "mean": 27.71,
+        "max": 30.0
+      },
+      "humidity": {
+        "min": 90.0,
+        "mean": 94.98,
+        "max": 99.89
+      },
+      "ph": {
+        "min": 5.5,
+        "mean": 5.96,
+        "max": 6.47
+      },
+      "rainfall": {
+        "min": 130.96,
+        "mean": 175.16,
+        "max": 223.67
+      }
+    },
+    "coffee": {
+      "N": {
+        "min": 80.0,
+        "mean": 100.99,
+        "max": 120.0
+      },
+      "P": {
+        "min": 15.0,
+        "mean": 27.48,
+        "max": 40.0
+      },
+      "K": {
+        "min": 25.0,
+        "mean": 30.16,
+        "max": 35.0
+      },
+      "temperature": {
+        "min": 23.27,
+        "mean": 25.66,
+        "max": 28.0
+      },
+      "humidity": {
+        "min": 50.11,
+        "mean": 59.59,
+        "max": 69.91
+      },
+      "ph": {
+        "min": 6.01,
+        "mean": 6.75,
+        "max": 7.5
+      },
+      "rainfall": {
+        "min": 117.14,
+        "mean": 156.26,
+        "max": 198.83
+      }
+    },
+    "cotton": {
+      "N": {
+        "min": 100.0,
+        "mean": 118.29,
+        "max": 140.0
+      },
+      "P": {
+        "min": 35.0,
+        "mean": 48.7,
+        "max": 60.0
+      },
+      "K": {
+        "min": 15.0,
+        "mean": 20.53,
+        "max": 25.0
+      },
+      "temperature": {
+        "min": 22.0,
+        "mean": 24.17,
+        "max": 25.88
+      },
+      "humidity": {
+        "min": 75.17,
+        "mean": 80.09,
+        "max": 84.92
+      },
+      "ph": {
+        "min": 5.84,
+        "mean": 6.96,
+        "max": 8.0
+      },
+      "rainfall": {
+        "min": 62.06,
+        "mean": 82.74,
+        "max": 99.74
+      }
+    },
+    "grapes": {
+      "N": {
+        "min": 0.0,
+        "mean": 19.4,
+        "max": 40.0
+      },
+      "P": {
+        "min": 120.0,
+        "mean": 131.86,
+        "max": 145.0
+      },
+      "K": {
+        "min": 195.0,
+        "mean": 200.28,
+        "max": 205.0
+      },
+      "temperature": {
+        "min": 9.4,
+        "mean": 25.02,
+        "max": 40.66
+      },
+      "humidity": {
+        "min": 80.02,
+        "mean": 82.14,
+        "max": 83.99
+      },
+      "ph": {
+        "min": 5.51,
+        "mean": 5.97,
+        "max": 6.49
+      },
+      "rainfall": {
+        "min": 65.06,
+        "mean": 70.26,
+        "max": 74.91
+      }
+    },
+    "jute": {
+      "N": {
+        "min": 60.0,
+        "mean": 80.91,
+        "max": 99.0
+      },
+      "P": {
+        "min": 35.0,
+        "mean": 46.97,
+        "max": 60.0
+      },
+      "K": {
+        "min": 35.0,
+        "mean": 39.65,
+        "max": 45.0
+      },
+      "temperature": {
+        "min": 23.1,
+        "mean": 25.03,
+        "max": 26.95
+      },
+      "humidity": {
+        "min": 70.11,
+        "mean": 79.95,
+        "max": 89.97
+      },
+      "ph": {
+        "min": 6.02,
+        "mean": 6.69,
+        "max": 7.48
+      },
+      "rainfall": {
+        "min": 150.88,
+        "mean": 174.68,
+        "max": 199.88
+      }
+    },
+    "kidneybeans": {
+      "N": {
+        "min": 0.0,
+        "mean": 19.16,
+        "max": 40.0
+      },
+      "P": {
+        "min": 55.0,
+        "mean": 67.77,
+        "max": 80.0
+      },
+      "K": {
+        "min": 15.0,
+        "mean": 19.9,
+        "max": 25.0
+      },
+      "temperature": {
+        "min": 15.1,
+        "mean": 19.63,
+        "max": 24.49
+      },
+      "humidity": {
+        "min": 18.13,
+        "mean": 22.05,
+        "max": 24.93
+      },
+      "ph": {
+        "min": 5.51,
+        "mean": 5.73,
+        "max": 6.0
+      },
+      "rainfall": {
+        "min": 60.05,
+        "mean": 105.25,
+        "max": 148.02
+      }
+    },
+    "lentil": {
+      "N": {
+        "min": 0.0,
+        "mean": 19.35,
+        "max": 40.0
+      },
+      "P": {
+        "min": 55.0,
+        "mean": 67.49,
+        "max": 80.0
+      },
+      "K": {
+        "min": 15.0,
+        "mean": 19.59,
+        "max": 25.0
+      },
+      "temperature": {
+        "min": 18.03,
+        "mean": 23.52,
+        "max": 29.77
+      },
+      "humidity": {
+        "min": 60.11,
+        "mean": 64.75,
+        "max": 69.95
+      },
+      "ph": {
+        "min": 5.9,
+        "mean": 6.88,
+        "max": 7.79
+      },
+      "rainfall": {
+        "min": 35.02,
+        "mean": 44.3,
+        "max": 54.99
+      }
+    },
+    "maize": {
+      "N": {
+        "min": 60.0,
+        "mean": 79.4,
+        "max": 100.0
+      },
+      "P": {
+        "min": 35.0,
+        "mean": 46.46,
+        "max": 60.0
+      },
+      "K": {
+        "min": 15.0,
+        "mean": 19.85,
+        "max": 25.0
+      },
+      "temperature": {
+        "min": 18.02,
+        "mean": 22.06,
+        "max": 26.49
+      },
+      "humidity": {
+        "min": 55.03,
+        "mean": 65.16,
+        "max": 73.87
+      },
+      "ph": {
+        "min": 5.51,
+        "mean": 6.26,
+        "max": 6.99
+      },
+      "rainfall": {
+        "min": 60.99,
+        "mean": 86.07,
+        "max": 109.59
+      }
+    },
+    "mango": {
+      "N": {
+        "min": 0.0,
+        "mean": 19.99,
+        "max": 40.0
+      },
+      "P": {
+        "min": 15.0,
+        "mean": 27.73,
+        "max": 40.0
+      },
+      "K": {
+        "min": 25.0,
+        "mean": 29.85,
+        "max": 35.0
+      },
+      "temperature": {
+        "min": 27.41,
+        "mean": 31.02,
+        "max": 36.0
+      },
+      "humidity": {
+        "min": 45.0,
+        "mean": 50.17,
+        "max": 54.92
+      },
+      "ph": {
+        "min": 4.51,
+        "mean": 5.74,
+        "max": 6.98
+      },
+      "rainfall": {
+        "min": 89.15,
+        "mean": 95.05,
+        "max": 100.99
+      }
+    },
+    "mothbeans": {
+      "N": {
+        "min": 0.0,
+        "mean": 18.17,
+        "max": 40.0
+      },
+      "P": {
+        "min": 35.0,
+        "mean": 47.12,
+        "max": 60.0
+      },
+      "K": {
+        "min": 15.0,
+        "mean": 20.01,
+        "max": 25.0
+      },
+      "temperature": {
+        "min": 24.09,
+        "mean": 28.21,
+        "max": 31.97
+      },
+      "humidity": {
+        "min": 40.02,
+        "mean": 52.08,
+        "max": 64.78
+      },
+      "ph": {
+        "min": 3.51,
+        "mean": 6.4,
+        "max": 9.81
+      },
+      "rainfall": {
+        "min": 30.16,
+        "mean": 52.23,
+        "max": 74.97
+      }
+    },
+    "mungbean": {
+      "N": {
+        "min": 1.0,
+        "mean": 21.66,
+        "max": 40.0
+      },
+      "P": {
+        "min": 35.0,
+        "mean": 48.74,
+        "max": 60.0
+      },
+      "K": {
+        "min": 15.0,
+        "mean": 19.97,
+        "max": 25.0
+      },
+      "temperature": {
+        "min": 27.07,
+        "mean": 28.5,
+        "max": 29.88
+      },
+      "humidity": {
+        "min": 80.04,
+        "mean": 85.07,
+        "max": 89.99
+      },
+      "ph": {
+        "min": 6.2,
+        "mean": 6.7,
+        "max": 7.2
+      },
+      "rainfall": {
+        "min": 36.24,
+        "mean": 46.94,
+        "max": 59.94
+      }
+    },
+    "muskmelon": {
+      "N": {
+        "min": 80.0,
+        "mean": 98.86,
+        "max": 120.0
+      },
+      "P": {
+        "min": 5.0,
+        "mean": 18.01,
+        "max": 30.0
+      },
+      "K": {
+        "min": 45.0,
+        "mean": 50.31,
+        "max": 55.0
+      },
+      "temperature": {
+        "min": 27.03,
+        "mean": 28.51,
+        "max": 29.93
+      },
+      "humidity": {
+        "min": 90.02,
+        "mean": 92.67,
+        "max": 94.97
+      },
+      "ph": {
+        "min": 6.0,
+        "mean": 6.41,
+        "max": 6.78
+      },
+      "rainfall": {
+        "min": 20.04,
+        "mean": 24.58,
+        "max": 29.89
+      }
+    },
+    "orange": {
+      "N": {
+        "min": 0.0,
+        "mean": 19.36,
+        "max": 40.0
+      },
+      "P": {
+        "min": 5.0,
+        "mean": 17.02,
+        "max": 30.0
+      },
+      "K": {
+        "min": 5.0,
+        "mean": 9.92,
+        "max": 15.0
+      },
+      "temperature": {
+        "min": 10.1,
+        "mean": 23.33,
+        "max": 33.62
+      },
+      "humidity": {
+        "min": 90.11,
+        "mean": 92.54,
+        "max": 94.99
+      },
+      "ph": {
+        "min": 6.0,
+        "mean": 6.95,
+        "max": 7.99
+      },
+      "rainfall": {
+        "min": 100.36,
+        "mean": 109.79,
+        "max": 119.86
+      }
+    },
+    "papaya": {
+      "N": {
+        "min": 30.0,
+        "mean": 47.07,
+        "max": 70.0
+      },
+      "P": {
+        "min": 45.0,
+        "mean": 58.69,
+        "max": 70.0
+      },
+      "K": {
+        "min": 45.0,
+        "mean": 49.56,
+        "max": 55.0
+      },
+      "temperature": {
+        "min": 23.21,
+        "mean": 33.09,
+        "max": 43.31
+      },
+      "humidity": {
+        "min": 90.05,
+        "mean": 92.55,
+        "max": 94.97
+      },
+      "ph": {
+        "min": 6.51,
+        "mean": 6.76,
+        "max": 7.0
+      },
+      "rainfall": {
+        "min": 40.12,
+        "mean": 142.97,
+        "max": 244.13
+      }
+    },
+    "pigeonpeas": {
+      "N": {
+        "min": 0.0,
+        "mean": 21.63,
+        "max": 40.0
+      },
+      "P": {
+        "min": 56.0,
+        "mean": 66.75,
+        "max": 80.0
+      },
+      "K": {
+        "min": 15.0,
+        "mean": 19.94,
+        "max": 25.0
+      },
+      "temperature": {
+        "min": 18.05,
+        "mean": 27.06,
+        "max": 36.52
+      },
+      "humidity": {
+        "min": 30.5,
+        "mean": 49.62,
+        "max": 69.65
+      },
+      "ph": {
+        "min": 4.57,
+        "mean": 6.08,
+        "max": 7.39
+      },
+      "rainfall": {
+        "min": 90.42,
+        "mean": 144.25,
+        "max": 197.97
+      }
+    },
+    "pomegranate": {
+      "N": {
+        "min": 0.0,
+        "mean": 18.79,
+        "max": 40.0
+      },
+      "P": {
+        "min": 5.0,
+        "mean": 16.62,
+        "max": 30.0
+      },
+      "K": {
+        "min": 35.0,
+        "mean": 39.85,
+        "max": 45.0
+      },
+      "temperature": {
+        "min": 18.03,
+        "mean": 21.52,
+        "max": 24.99
+      },
+      "humidity": {
+        "min": 85.0,
+        "mean": 89.85,
+        "max": 94.97
+      },
+      "ph": {
+        "min": 5.52,
+        "mean": 6.32,
+        "max": 7.2
+      },
+      "rainfall": {
+        "min": 102.06,
+        "mean": 106.42,
+        "max": 111.91
+      }
+    },
+    "rice": {
+      "N": {
+        "min": 60.0,
+        "mean": 79.32,
+        "max": 99.0
+      },
+      "P": {
+        "min": 35.0,
+        "mean": 48.16,
+        "max": 60.0
+      },
+      "K": {
+        "min": 35.0,
+        "mean": 39.63,
+        "max": 45.0
+      },
+      "temperature": {
+        "min": 20.05,
+        "mean": 23.54,
+        "max": 26.99
+      },
+      "humidity": {
+        "min": 80.11,
+        "mean": 82.38,
+        "max": 84.99
+      },
+      "ph": {
+        "min": 5.02,
+        "mean": 6.43,
+        "max": 7.77
+      },
+      "rainfall": {
+        "min": 184.45,
+        "mean": 236.89,
+        "max": 297.47
+      }
+    },
+    "watermelon": {
+      "N": {
+        "min": 80.0,
+        "mean": 100.66,
+        "max": 120.0
+      },
+      "P": {
+        "min": 5.0,
+        "mean": 17.14,
+        "max": 30.0
+      },
+      "K": {
+        "min": 45.0,
+        "mean": 49.21,
+        "max": 55.0
+      },
+      "temperature": {
+        "min": 24.01,
+        "mean": 25.5,
+        "max": 27.0
+      },
+      "humidity": {
+        "min": 80.06,
+        "mean": 85.51,
+        "max": 89.98
+      },
+      "ph": {
+        "min": 6.01,
+        "mean": 6.49,
+        "max": 6.99
+      },
+      "rainfall": {
+        "min": 40.28,
+        "mean": 50.53,
+        "max": 59.96
+      }
+    }
+  },
+  "classification_report": {
+    "apple": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "banana": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "blackgram": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "chickpea": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "coconut": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "coffee": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "cotton": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "grapes": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "jute": {
+      "precision": 0.9444444444444444,
+      "recall": 0.85,
+      "f1-score": 0.8947368421052632,
+      "support": 20.0
+    },
+    "kidneybeans": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "lentil": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "maize": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "mango": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "mothbeans": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "mungbean": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "muskmelon": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "orange": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "papaya": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "pigeonpeas": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "pomegranate": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "rice": {
+      "precision": 0.8636363636363636,
+      "recall": 0.95,
+      "f1-score": 0.9047619047619048,
+      "support": 20.0
+    },
+    "watermelon": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "accuracy": 0.990909090909091,
+    "macro avg": {
+      "precision": 0.9912764003673094,
+      "recall": 0.990909090909091,
+      "f1-score": 0.9908863066757804,
+      "support": 440.0
+    },
+    "weighted avg": {
+      "precision": 0.9912764003673095,
+      "recall": 0.990909090909091,
+      "f1-score": 0.9908863066757803,
+      "support": 440.0
+    }
+  },
+  "trained_at": "2026-12-07T06:58:10.234431+00:00"
+}
