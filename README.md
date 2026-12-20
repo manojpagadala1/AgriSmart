@@ -87,9 +87,9 @@ cd backend
 .\.venv\Scripts\python.exe manage.py seed_demo_data
 
 # Start Django API server
-.\.venv\Scripts\python.exe manage.py runserver
+.\.venv\Scripts\python.exe manage.py runserver 127.0.0.1:8005
 ```
-Backend runs at `http://127.0.0.1:8000` (Swagger Docs at `http://127.0.0.1:8000/api/docs/`).
+Backend runs at `http://127.0.0.1:8005` (Swagger Docs at `http://127.0.0.1:8005/api/docs/`).
 
 ### 3. Frontend Setup (New PowerShell Terminal)
 ```powershell
@@ -151,8 +151,8 @@ The frontend is deployed on Vercel. The Django API can be created from the root 
 Render's free web service can sleep when idle, and its free PostgreSQL database expires after 30 days. Do not use this configuration for production or important data.
 
 After the Render service is live:
-1. Copy its public `.onrender.com` URL and add `VITE_API_BASE_URL` to the Vercel project's Production environment variables, with the value `https://<render-service>.onrender.com/api`.
-2. Redeploy the Vercel frontend so the built app uses the API URL.
+1. The Vercel rewrite in `frontend/vercel.json` sends `/api/*` requests to `https://agrismart-api.onrender.com/api/*`, matching the service name in `render.yaml`. If Render assigns a different public hostname, update the rewrite destination to that service's `.onrender.com` URL.
+2. Deploy the Render Blueprint and wait for `https://agrismart-api.onrender.com/api/health/` to return a JSON status response. The Vercel frontend uses this API rewrite by default, so it does not need `VITE_API_BASE_URL` set.
 3. Register a farmer account on the deployed frontend. Do not use the local seeded demo passwords on a public deployment.
 
 ## Production Deployment Notes

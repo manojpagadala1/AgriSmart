@@ -1,8 +1,8 @@
 # AgriSmart AI — REST API Documentation
 
 Interactive Swagger/OpenAPI documentation is served live by the Django backend at:
-- **Swagger UI:** `http://127.0.0.1:8000/api/docs/`
-- **OpenAPI Schema JSON:** `http://127.0.0.1:8000/api/schema/`
+- **Swagger UI:** `http://127.0.0.1:8005/api/docs/`
+- **OpenAPI Schema JSON:** `http://127.0.0.1:8005/api/schema/`
 
 All protected endpoints require header:
 `Authorization: Bearer <access_token>`
